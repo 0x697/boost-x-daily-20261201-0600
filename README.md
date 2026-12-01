@@ -19,3 +19,7 @@ posts.
 
 The post URLs are filled into `POSTS.json` after they are posted on X; until
 then it holds an empty placeholder list.
+
+## Posts
+
+- Quote 1: https://x.com/biskwip/status/2127715520061272191 — @biskwip quote of the Kolbo.AI pool post https://x.com/makefunai/status/2127044154693984262, posted 1 Dec 2026 17:44 WIB, inside the entry window.
